@@ -1,0 +1,22 @@
+# Build output
+build/
+dist/
+*.pyc
+__pycache__/
+
+# Installer staging + big artifacts (these are huge / third-party; not committed.
+# The built installer is published on GitHub Releases instead.)
+installer/payload/
+installer/*.exe
+installer/Output/
+
+# Bundled third-party tools (downloaded at build time, not redistributed in git)
+ffmpeg.exe
+ffprobe.exe
+gswin64c.exe
+gsdll64.dll
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
